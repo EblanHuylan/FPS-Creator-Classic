@@ -10,9 +10,8 @@ include1=FPSC-Screens\FPSC-ScreensMain.dba
 include2=FPSC-Screens\FPSC-Screens.dba
 include3=FPSC-Common\FPSC-Common.dba
 include4=FPSC-Debug\FPSC-Debug.dba
-include5=FPSC-AI\FPSC-AI.dba
-include6=FPSC-Entities\FPSC-EntitiesAI.dba
-include7=FPSC-AI\FPSC-AIHUD.dba
+include5=FPSC-Entities\FPSC-EntitiesAI.dba
+include6=FPSC-AI\FPSC-AIHUD.dba
 ; The compiler only needs to read the final source from this entry - the editor
 ; handles include files, concatenation, etc.
 final source=_Temp.dbsource

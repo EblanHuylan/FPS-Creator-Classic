@@ -3,6 +3,9 @@
 #include    <windows.h>                 
 #include    <mmreg.h>
 
+#ifndef DIRECTSOUND_VERSION
+#define DIRECTSOUND_VERSION 0x0900      // Need DirectSound 8+ types
+#endif
 #include    <dsound.h>                  // from the directx 8 sdk
 
 #include    <vorbis/codec.h>            // from the vorbis sdk

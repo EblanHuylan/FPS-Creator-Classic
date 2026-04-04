@@ -1,0 +1,27 @@
+/BCG
+*.bin
+*.dbo
+*.jpg
+*.dds
+*.wav
+*.png
+*.txt
+*.X
+*.tga
+*.ogg
+*.exe
+*.obj
+*.dll
+/MicrosoftDirectXSDK(June2010)
+/OGG (for FPSC Editor)
+*.tlog
+/FPS Creator Editor/Release
+/FPS Creator Editor/ReleaseTGCStore
+/Dark Basic Pro Shared/Dark Basic Pro/Projects/FPSCREATOR/Files/gamecore
+*.dat
+/Dark Basic Pro Shared/Dark Basic Pro/Projects/FPSCREATOR/Files/levelbank
+*.fpm
+Dark Basic Pro Shared/Dark Basic Pro/Projects/FPSCREATOR/Files/gamecore.zip
+/Dark Basic Pro Shared/Dark Basic Pro/Projects/FPSCREATOR/Files/mapbank/testmap
+Dark Basic Pro Shared/Dark Basic Pro/Projects/FPSCREATOR/Files/editors/gridedit/cfg.cfg
+Dark Basic Pro Shared/Dark Basic Pro/Projects/FPSCREATOR/Files/editors/gridedit/temp.fpm

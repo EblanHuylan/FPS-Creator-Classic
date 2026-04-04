@@ -93,6 +93,13 @@ _part_movedebrisifinray:
 _decalelement_create:
 _flakelement_create:
 _flakelement_explodeinstantly:
+_saveload_savebox_init:
+_ai_reset:
+_ai_setkeywords:
+_ai_load:
+_ai_control:
+_ai_hud_view:
+_ai_free:
 return
 
 function timestampactivity(a,s$)

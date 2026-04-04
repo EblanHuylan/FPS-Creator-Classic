@@ -193,6 +193,7 @@ BOOL cFront::OnInitDialog()
 	GetPrivateProfileString ( _T ( "Splash" ), _T ( "Start" ), _T ( "" ), szString, MAX_PATH, theApp.m_szLanguage );
 	m_Edit.SetWindowText ( szString );
 
+	/* Bye Bye Vista - By Order!
 	// V110 - 300508 - if VISTA, detect if not administrator and UAC enabled
 	if ( stricmp ( CheckOSVersion(), "Windows Vista" )==NULL )
 	{
@@ -212,6 +213,7 @@ BOOL cFront::OnInitDialog()
 			PostQuitMessage ( 0 );
 		}
 	}
+	*/
 
 	SetCurrentDirectory ( theApp.m_szDirectory );
 	SetCurrentDirectory ( theApp.m_szLanguagePath );

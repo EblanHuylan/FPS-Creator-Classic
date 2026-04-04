@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +w \"D:/DEV/FPSCREATOR/BCG/BCGControlBar/BCGMenuBar.h\" \"D:/DEV/FPSCREATOR/BCG/BCGControlBar/BCGPopupMenu.h\" \"D:/DEV/FPSCREATOR/BCG/BCGControlBar/BCGMainClientAreaWnd.cpp\" \"D:/DEV/FPSCREATOR/BCG/BCGControlBar/BCGMDIFrameWnd.cpp\" \"D:/DEV/FPSCREATOR/BCG/BCGControlBar/MenuPage.cpp\")"
+    ]
+  }
+}
